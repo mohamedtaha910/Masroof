@@ -40,7 +40,7 @@ class _BudgetsPageState extends State<BudgetsPage> {
           sigmay: 8,
           child: AppBar(
             automaticallyImplyLeading: false,
-            backgroundColor: AppColors.neutralColor.withAlpha(150),
+            backgroundColor: AppColors.neutralColor.withAlpha(120),
             surfaceTintColor: Colors.transparent,
             bottom: PreferredSize(
               preferredSize: Size(double.infinity, 1.h),
