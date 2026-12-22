@@ -31,7 +31,7 @@ class _SignUpFormState extends State<SignUpForm> {
     return BlocConsumer<AuthCubit, AuthState>(
       listener: (context, state) {
         if (state is AuthSuccess) {
-          GoRouter.of(context).push(AppRoutes.krootPage);
+          GoRouter.of(context).go(AppRoutes.kHomePage);
         } else if (state is AuthError) {
           showErrorMessage(context, message: state.error);
         }
