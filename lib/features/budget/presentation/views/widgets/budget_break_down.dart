@@ -3,6 +3,7 @@ import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:iconsax_flutter/iconsax_flutter.dart';
 import 'package:masroof/core/utils/app_colors.dart';
 import 'package:masroof/core/utils/helper.dart';
+import 'package:masroof/core/widgets/custom_divider.dart';
 import 'package:masroof/features/transaction/presentation/views/widgets/transaction_info.dart';
 
 class BudgetBreakDown extends StatelessWidget {

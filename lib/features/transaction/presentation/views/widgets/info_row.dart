@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
-import 'package:masroof/core/utils/app_colors.dart';
 
 class InfoRow extends StatelessWidget {
   const InfoRow({

@@ -4,6 +4,7 @@ import 'package:iconsax_flutter/iconsax_flutter.dart';
 import 'package:masroof/core/utils/app_colors.dart';
 import 'package:masroof/core/utils/categories.dart';
 import 'package:masroof/core/utils/helper.dart';
+import 'package:masroof/core/widgets/custom_divider.dart';
 import 'package:masroof/features/transaction/domain/entities/tranaction_entity.dart';
 
 class SpendingInsights extends StatelessWidget {
@@ -42,11 +43,9 @@ class SpendingInsights extends StatelessWidget {
             value: '${savingsRate.toStringAsFixed(1)} %',
           ),
           // SizedBox(height: 12.h),
-          Container(
-            height: 1.1.h,
-            width: double.infinity,
-            margin: EdgeInsets.symmetric(vertical: 14.h),
-            color: Colors.white,
+          Padding(
+            padding: EdgeInsets.symmetric(vertical: 14.h, horizontal: 16.w),
+            child: CustomHorizintalline(),
           ),
           InsightRow(
             icon: Icon(
@@ -58,14 +57,18 @@ class SpendingInsights extends StatelessWidget {
             subTitle: 'average expenses per day',
             value: '${AppHelpers.formatNumber(averageDailySpending)} £',
           ),
-          // SizedBox(height: 14.h),
-          Container(
-            height: 1.1.h,
-            width: double.infinity,
-            margin: EdgeInsets.symmetric(vertical: 14.h),
-            color: Colors.white,
-          ),
 
+          // SizedBox(height: 14.h),
+          // Container(
+          //   height: 1.1.h,
+          //   width: double.infinity,
+          //   margin: EdgeInsets.symmetric(vertical: 14.h),
+          //   color: Colors.white,
+          // ),
+          Padding(
+            padding: EdgeInsets.symmetric(vertical: 14.h, horizontal: 16.w),
+            child: CustomHorizintalline(),
+          ),
           InsightRow(
             icon: Image.asset(
               largestExpenseTransaction.category.iconPath,

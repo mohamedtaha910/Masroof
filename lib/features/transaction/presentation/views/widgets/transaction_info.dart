@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil_plus/flutter_screenutil_plus.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:iconsax_flutter/iconsax_flutter.dart';
 import 'package:intl/intl.dart';
 import 'package:masroof/core/utils/app_colors.dart';
 import 'package:masroof/core/utils/categories.dart';
+import 'package:masroof/core/widgets/custom_divider.dart';
 import 'package:masroof/features/transaction/domain/entities/tranaction_entity.dart';
 import 'package:masroof/features/transaction/presentation/views/widgets/info_row.dart';
-import 'package:masroof/features/transaction/presentation/views/widgets/transaction_details_body.dart';
 
 class TransactionInfo extends StatelessWidget {
   const TransactionInfo({
@@ -39,9 +38,12 @@ class TransactionInfo extends StatelessWidget {
             icon: Image.asset('assets/icons/calendar.png', height: 18.h),
             color: Colors.orange.withAlpha(40),
           ),
-          SizedBox(height: 14.h),
-          CustomHorizintalline(color: AppColors.mutedColor.withAlpha(40)),
-          SizedBox(height: 14.h),
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 14.h),
+            child: CustomHorizintalline(
+              color: AppColors.secondaryColor.withAlpha(30),
+            ),
+          ),
           InfoRow(
             label: 'TYPE',
             body: '${type.name[0].toUpperCase()}${type.name.substring(1)}',
@@ -54,77 +56,25 @@ class TransactionInfo extends StatelessWidget {
                 height: 12.h,
               ),
             ),
-            // icon: Image.asset(
-            //   type == TransactionType.income
-            //       ? 'assets/icons/income00.png'
-            //       : 'assets/icons/expense2.png',
-            //   height: 18.h,
-            // ),
+
             color: type == TransactionType.income
                 ? AppColors.incomeColor.withAlpha(40)
                 : AppColors.expenseColor.withAlpha(40),
           ),
-          SizedBox(height: 14.h),
-         CustomHorizintalline(color: AppColors.mutedColor.withAlpha(40)),
-          SizedBox(height: 14.h),
+          // SizedBox(height: 14.h),
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 14.h),
+            child: CustomHorizintalline(
+              color: AppColors.secondaryColor.withAlpha(30),
+            ),
+          ),
           InfoRow(
             label: 'CATEGORY',
             body: category.name,
-            // icon: Icon(Iconsax.category, color: Colors.blue, size: 18.h),
             icon: Image.asset('assets/icons/category.png', height: 18.h),
-            color: Colors.blue.withAlpha(40),
+            color: Colors.blue.withAlpha(30),
           ),
         ],
-      ),
-    );
-  }
-}
-
-class CustomHorizintalline extends StatelessWidget {
-  const CustomHorizintalline({
-    super.key,
-    this.color = Colors.white,
-    this.height = 1,
-  });
-  final Color color;
-  final double height;
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: Container(
-        height: height.h,
-        // width: 250.w,
-        decoration: BoxDecoration(
-          color: color,
-          borderRadius: BorderRadius.circular(100),
-        ),
-      ),
-    );
-  }
-}
-
-class CustomVerticalline extends StatelessWidget {
-  const CustomVerticalline({
-    super.key,
-    this.color = Colors.white,
-    this.height = 10,
-    this.width = 1.2,
-  });
-  final Color color;
-  final double height;
-  final double width;
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: Container(
-        height: height.h,
-        width: width.w,
-        decoration: BoxDecoration(
-          color: color,
-          borderRadius: BorderRadius.circular(100),
-        ),
       ),
     );
   }
