@@ -32,7 +32,7 @@ class AnalyticsBuilder extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 SizedBox(height: 160.h),
-                Center(child: CustomLoadingIndicator()),
+                Center(child: CustomLoadingIndicator(isSingel: true)),
               ],
             );
           } else if (state is AnalyticsSuccess) {

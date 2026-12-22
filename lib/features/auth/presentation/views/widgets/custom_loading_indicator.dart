@@ -6,7 +6,8 @@ import 'package:flutter_spinkit/flutter_spinkit.dart';
 import 'package:masroof/core/utils/app_colors.dart';
 
 class CustomLoadingIndicator extends StatelessWidget {
-  const CustomLoadingIndicator({super.key});
+  const CustomLoadingIndicator({super.key, this.isSingel = false});
+  final bool isSingel;
 
   @override
   Widget build(BuildContext context) {
@@ -19,10 +20,12 @@ class CustomLoadingIndicator extends StatelessWidget {
           height: 140.h,
           width: 200.w,
           decoration: BoxDecoration(
-            color: AppColors.primaryColor.withAlpha(70),
+            color: !isSingel ? AppColors.primaryColor.withAlpha(70) : null,
 
             borderRadius: BorderRadius.circular(12.r),
-            border: Border.all(color: Colors.white.withAlpha(120), width: 1.w),
+            border: isSingel
+                ? null
+                : Border.all(color: Colors.white.withAlpha(120), width: 1.w),
           ),
           child: SpinKitFadingCircle(
             size: 40.r,

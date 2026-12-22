@@ -40,9 +40,9 @@ class _AuthTextFeildState extends State<AuthTextFeild> {
       child: TextFormField(
         validator: (data) {
           if (data!.isEmpty) {
-            return 'feild is required';
+            return 'Feild is required';
           } else if (widget.hintText == 'Password' && data.length < 6) {
-            return 'password must be at least 6 characters';
+            return 'Password must be at least 6 characters';
           } else {
             return null;
           }
@@ -95,7 +95,7 @@ class _AuthTextFeildState extends State<AuthTextFeild> {
           // ),
           focusedBorder: OutlineInputBorder(
             borderSide: BorderSide(
-              color: AppColors.tertiaryColor.withAlpha(150),
+              color: AppColors.tertiaryColor.withAlpha(80),
               width: 1.w,
             ),
             borderRadius: BorderRadius.circular(widget.borderRadius.r),
@@ -109,14 +109,14 @@ class _AuthTextFeildState extends State<AuthTextFeild> {
           ),
           errorBorder: OutlineInputBorder(
             borderSide: BorderSide(
-              color: Colors.grey.withAlpha(80),
+              color: Colors.red.withAlpha(100),
               width: 1.w,
             ),
             borderRadius: BorderRadius.circular(widget.borderRadius.r),
           ),
           focusedErrorBorder: OutlineInputBorder(
             borderSide: BorderSide(
-              color: Colors.red.withAlpha(200),
+              color: Colors.red.withAlpha(100),
               width: 1.w,
             ),
             borderRadius: BorderRadius.circular(widget.borderRadius.r),

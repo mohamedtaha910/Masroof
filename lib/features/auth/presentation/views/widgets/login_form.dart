@@ -79,6 +79,7 @@ class _LoginFormState extends State<LoginForm> {
                 AuthTextFeild(
                   height: 10,
                   hintText: 'Email',
+
                   // icon: Icons.email,
                   icon: Icons.mail_rounded,
                   onChanged: (value) {

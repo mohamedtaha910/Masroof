@@ -40,7 +40,7 @@ class TransactionInfo extends StatelessWidget {
             color: Colors.orange.withAlpha(40),
           ),
           SizedBox(height: 14.h),
-          CustomHorizintalline(),
+          CustomHorizintalline(color: AppColors.mutedColor.withAlpha(40)),
           SizedBox(height: 14.h),
           InfoRow(
             label: 'TYPE',
@@ -65,7 +65,7 @@ class TransactionInfo extends StatelessWidget {
                 : AppColors.expenseColor.withAlpha(40),
           ),
           SizedBox(height: 14.h),
-          CustomHorizintalline(),
+         CustomHorizintalline(color: AppColors.mutedColor.withAlpha(40)),
           SizedBox(height: 14.h),
           InfoRow(
             label: 'CATEGORY',
